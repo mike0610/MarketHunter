@@ -2,25 +2,25 @@
   "artifact": "trades.json",
   "artifacts": {
     "setup_reasons.json": {
-      "byte_count": 51415,
-      "sha256": "0b226fd024c0ac38e8a9e5c8bd59fd1a609603057ec73785d41e45a539a5555e",
+      "byte_count": 50671,
+      "sha256": "540336b92830ba397bc4c5262d22ffba6c7146a4635149d09b0fa30a242cb015",
       "source": "/research/statistics/setup-reasons"
     },
     "statistics.json": {
       "byte_count": 399,
-      "sha256": "9146b62f9ea05edea2dd7ccffee38aa453f4866da12f06f49892d40e3f85bbd7",
+      "sha256": "82be1251cb6c0923cb4079e9b1bfabde782735d0391d02cfac074712d13250d8",
       "source": "/research/statistics"
     },
     "trades.json": {
-      "byte_count": 2212601,
-      "sha256": "27a1dc8c0cffcf32da9f1b12f1f66dded47084fd804d8ce8f575e6492c63897f",
+      "byte_count": 2227106,
+      "sha256": "175a11553634d08f02073f4e9540bb7cf4158468fd985f303f99131870d74c13",
       "source": "/research/trades"
     }
   },
-  "byte_count": 2212601,
-  "captured_at_utc": "2026-12-09T11:34:08.927663+00:00",
-  "sha256": "27a1dc8c0cffcf32da9f1b12f1f66dded47084fd804d8ce8f575e6492c63897f",
+  "byte_count": 2227106,
+  "captured_at_utc": "2026-12-10T03:12:40.356124+00:00",
+  "sha256": "175a11553634d08f02073f4e9540bb7cf4158468fd985f303f99131870d74c13",
   "source": "/research/trades",
   "source_revision": "64e1269b98509a8641940634d71075a3366a1bba",
-  "total": 1243
+  "total": 1250
 }
